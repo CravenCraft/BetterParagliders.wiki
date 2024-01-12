@@ -2,34 +2,36 @@
 * **melee_stamina_consumption**
   * **Description**: How much more/less stamina is consumed from melee attacks.
   * **Default Value**: 1.0
-  * **Range**: 0.0 -> 10.0
+  * **Range**: 0.0 &rarr; 10.0
 
 * **two_handed_stamina_consumption**
   * **Description**: How much more/less stamina is consumed from two handed attacks
   * **Default Value**: 2.0
-  * **Range**: 0.0 -> 10.0
+  * **Range**: 0.0 &rarr; 10.0
   * **Note**: stacks with **melee_stamina_consumption**
 
 * **one_handed_stamina_consumption**
   * **Description**: How much more/less stamina is consumed from two handed attacks
   * **Default Value**: 2.5
-  * **Range**: 0.0 -> 10.0
+  * **Range**: 0.0 &rarr; 10.0
   * **Note**: stacks with **melee_stamina_consumption**
 
-* **one_handed_stamina_consumption**
+* **ranged_stamina_consumption **
   * **Description**: The base amount of stamina a range attack will cost.
   * **Default Value**: 1.0
-  * **Range**: 0.0 => 10.0
+  * **Range**: 0.0 &rarr; 10.0
 
-	#The base amount of stamina a range attack will cost.
-	#Range: 0.0 ~ 10.0
-	ranged_stamina_consumption = 1.0
-	#The base amount of stamina blocking with a shield will cost.
-	#Range: 0.0 ~ 100.0
-	block_stamina_consumption = 10.0
-	#The base amount of stamina blocking a projectile will cost (in addition to blocking cost).
-	#Range: 0.0 ~ 100.0
-	projectile_stamina_consumption = 10.0
+* **block_stamina_consumption **
+  * **Description**: The base amount of stamina blocking with a shield will cost.
+  * **Default Value**: 10.0
+  * **Range**: 0.0 &rarr; 100.0
+
+* **projectile_stamina_consumption **
+  * **Description**: The base amount of stamina blocking a projectile will cost (in addition to blocking cost).
+  * **Default Value**: 10.0
+  * **Range**: 0.0 &rarr; 100.0
+
+
 	#The effect ID that will be applied when a player runs out of stamina (default is Mining Fatigue and Weakness respectively).
 	#Refer to https://minecraft.fandom.com/wiki/Effect#Effect_list for a list of the effects and their corresponding IDs
 	effects = [4, 18]
