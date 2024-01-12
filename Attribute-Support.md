@@ -6,7 +6,8 @@ This mod contains multiple attributes that determine how stamina is drained. The
 * **swimming_stamina_reduction** - Reduces the amount of stamina drained when **sprint_swimming**
 * **idle_stamina_regen** - Increases the amount of stamina regained when **idle** (e.g., standing or walking)
 * **submerged_stamina_regen** - Increases the amount of stamina regained when **idle** in water (by default it's about half of idle regen rate)
-* **water_breathing_stamina_regen**
+* **water_breathing_stamina_regen** - Increases the amount of stamina regained when **idle** in water with the **water breathing effect** (by default 
+                                      this is slightly less than the idle regen rate)
 * **base_melee_stamina_reduction**
 * **two_handed_stamina_reduction**
 * **one_handed_stamina_reduction**
