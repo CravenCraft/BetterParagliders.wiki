@@ -1,6 +1,6 @@
 # List of Server Config Options
 * melee_stamina_consumption: How much more/less stamina is consumed from two handed attacks (stacks with MELEE_STAMINA_CONSUMPTION).
-        * **Default Value**: 1.0
+* **Default Value**: 1.0
 	* **Range**: 0.0 ~ 10.0
 	two_handed_stamina_consumption = 2.0
 	#How much more/less stamina is consumed from one handed (and dual wielding) attacks (stacks with MELEE_STAMINA_CONSUMPTION).
