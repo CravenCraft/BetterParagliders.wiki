@@ -32,7 +32,7 @@ Well, that's entirely possible with the help of datapacks!
 Attached below is an example datapack that contains examples of multiple items using all 3 different **types** as a frame of reference for how
 everything should be structured.
 
-[BetterParaglidersExampleDatapack.zip](https://github.com/CravenCraft/BetterParagliders/files/13915288/BetterParaglidersExampleDatapack.zip)
+> [BetterParaglidersExampleDatapack.zip](https://github.com/CravenCraft/BetterParagliders/files/13915288/BetterParaglidersExampleDatapack.zip)
 
 
 # Note On Stamina Cost
