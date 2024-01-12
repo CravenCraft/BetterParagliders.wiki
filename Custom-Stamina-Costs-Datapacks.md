@@ -7,3 +7,9 @@ Well, that's entirely possible with the help of datapacks!
 # Required Fields
 * **type** - A **String** value that can be either **melee_weapon**, **ranged_weapon**, or **shield**.
 * **stamina_cost** - An **Integer** value that can be any positive value (ex., 0, 5, 10).
+
+# Example
+`{
+  "type": "ranged_weapon",
+  "stamina_cost": 10
+}`
