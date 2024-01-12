@@ -1,6 +1,6 @@
 # List of Server Config Options
 * **melee_stamina_consumption**:
- * **Description**: How much more/less stamina is consumed from melee attacks.
+  * **Description**: How much more/less stamina is consumed from melee attacks.
   * **Default Value**: 1.0
   * **Range**: 0.0 - 10.0
 
