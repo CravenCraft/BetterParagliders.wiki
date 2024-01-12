@@ -5,7 +5,7 @@ Out of the box this mod should support _most_ modded weapons to a certain degree
 Well, that's entirely possible with the help of datapacks! 
 
 # Required Fields
-* **type** - > A **String** value that can be either **melee_weapon**, **ranged_weapon**, or **shield**.
+* **type** - A **String** value that can be either **melee_weapon**, **ranged_weapon**, or **shield**.
 * **stamina_cost** - An **Integer** value that can be any positive value (ex., 0, 5, 10).
 
 # Examples
