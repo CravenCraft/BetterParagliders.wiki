@@ -11,8 +11,20 @@ Well, that's entirely possible with the help of datapacks!
 # Example
 ```
 {
+  "type": "melee_weapon",
+  "stamina_cost": 20
+}
+```
+```
+{
   "type": "ranged_weapon",
-  "stamina_cost": 10
+  "stamina_cost": 12
+}
+```
+```
+{
+  "type": "shield",
+  "stamina_cost": 15
 }
 ```
 
