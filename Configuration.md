@@ -1,8 +1,8 @@
 # List of Server Config Options
-```
 	#How much more/less stamina is consumed from melee attacks.
 	#Range: 0.0 ~ 10.0
-	melee_stamina_consumption = 1.0
+* **melee_stamina_consumption ** - 
+> df
 	#How much more/less stamina is consumed from two handed attacks (stacks with MELEE_STAMINA_CONSUMPTION).
 	#Range: 0.0 ~ 10.0
 	two_handed_stamina_consumption = 2.0
@@ -24,4 +24,3 @@
 	#The strength applied to the depletion effect above (The default is 2 and 7. A value such as 4 would apply Weakness IV).
 	#If no value is set here, and an extra effect is added above, then the effect strength will default to 1.
 	effects_strength = [5, 1]
-```
