@@ -15,3 +15,6 @@ Well, that's entirely possible with the help of datapacks!
   "stamina_cost": 10
 }
 ```
+
+# Note On Stamina Cost
+The **stamina_cost** field is pretty sensitive. So, stick with lower values and play around to see what levels work best for your weapons. As a frame of reference, an **iron sword** drains about **18** stamina per swing.
