@@ -1,6 +1,8 @@
 # Server Config
-The server config is located where all server config files are located
-> your_world_save/serverconfig/betterparagliders-server.json
+The server config is located where all server config files are located:
+> _your_world_save_/serverconfig/betterparagliders-server.json
+
+Here you can control a great deal of how stamina is drained from the player.
 
 ## List of Server Config Options
 * **melee_stamina_consumption**
