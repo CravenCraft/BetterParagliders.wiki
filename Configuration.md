@@ -1,6 +1,4 @@
 # List of Server Config Options
-	#How much more/less stamina is consumed from melee attacks.
-	#Range: 0.0 ~ 10.0
 * **melee_stamina_consumption ** - 
 	#How much more/less stamina is consumed from two handed attacks (stacks with MELEE_STAMINA_CONSUMPTION).
 	#Range: 0.0 ~ 10.0
