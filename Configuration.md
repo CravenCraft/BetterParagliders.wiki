@@ -1,4 +1,8 @@
-# List of Server Config Options
+# Server Config
+The server config is located where all server config files are located
+> your_world_save/serverconfig/betterparagliders-server.json
+
+## List of Server Config Options
 * **melee_stamina_consumption**
   * **Description**: How much more/less stamina is consumed from melee attacks.
   * **Default Value**: 1.0
