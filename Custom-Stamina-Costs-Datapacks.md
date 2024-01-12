@@ -1,6 +1,9 @@
-# Custom Stamina Costs Datapacks
+# Why Datapacks?
 
 Out of the box this mod should support _most_ modded weapons to a certain degree of balance, but there will always be cases where certain modded equipment just doesn't play nice or the player wants to have full control of **exactly** how much stamina is drained from each weapon, bow, crossbow, and shield.
 
 Well, that's entirely possible with the help of datapacks! 
 
+# Required Fields
+* **type** - A **String** value that can be either **melee_weapon**, **ranged_weapon**, or **shield**.
+* **stamina_cost** - An **Integer** value that can be any positive value (ex., 0, 5, 10).
