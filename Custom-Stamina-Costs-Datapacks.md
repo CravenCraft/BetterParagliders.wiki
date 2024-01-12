@@ -30,10 +30,9 @@ Well, that's entirely possible with the help of datapacks!
 
 ## Example Datapack
 Attached below is an example datapack that contains examples of multiple items using all 3 different **types** as a frame of reference for how
-everything should be structured.
+everything should be structured. This datapack will contain examples that modify both Vanilla items and items from the [Simply Swords](https://www.curseforge.com/minecraft/mc-mods/simply-swords) mod.
 
-> [BetterParaglidersExampleDatapack.zip](https://github.com/CravenCraft/BetterParagliders/files/13915288/BetterParaglidersExampleDatapack.zip)
-
+> [StaminaCostExampleDatapack.zip](https://github.com/CravenCraft/BetterParagliders/files/13924162/StaminaCostExampleDatapack.zip)
 
 # Note On Stamina Cost
 The **stamina_cost** field is pretty sensitive. So, stick with lower values and play around to see what levels work best for your weapons. As a frame of reference, an **iron sword** drains about **18** stamina per swing.
