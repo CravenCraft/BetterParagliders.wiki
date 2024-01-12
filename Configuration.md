@@ -2,7 +2,6 @@
 	#How much more/less stamina is consumed from melee attacks.
 	#Range: 0.0 ~ 10.0
 * **melee_stamina_consumption ** - 
-> df
 	#How much more/less stamina is consumed from two handed attacks (stacks with MELEE_STAMINA_CONSUMPTION).
 	#Range: 0.0 ~ 10.0
 	two_handed_stamina_consumption = 2.0
