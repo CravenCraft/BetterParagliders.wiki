@@ -13,5 +13,5 @@ This mod contains multiple attributes that determine how stamina is drained. The
                                      (stacks with **base_melee_stamina_reduction**)
 * **one_handed_stamina_reduction** - Decreases the amount of stamina drained from **one handed melee attacks**
                                      (stacks with **base_melee_stamina_reduction**)
-* **range_stamina_reduction** - Decreases the amount of stamina drained from **melee attacks**
-* **block_stamina_reduction** - Decreases the amount of stamina drained from **melee attacks**
+* **range_stamina_reduction** - Decreases the amount of stamina drained from **ranged attacks**
+* **block_stamina_reduction** - Decreases the amount of stamina drained from **blocking attacks**
