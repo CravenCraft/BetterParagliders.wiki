@@ -15,7 +15,6 @@ Well, that's entirely possible with the help of datapacks!
   "stamina_cost": 20
 }
 ```
-***
 ```
 {
   "type": "ranged_weapon",
