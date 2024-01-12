@@ -16,6 +16,11 @@
   * **Range**: 0.0 ~ 10.0
   * **Note**: stacks with **melee_stamina_consumption**
 
+* **one_handed_stamina_consumption**
+  * **Description**: The base amount of stamina a range attack will cost.
+  * **Default Value**: 1.0
+  * **Range**: 0.0 ~ 10.0
+
 	#The base amount of stamina a range attack will cost.
 	#Range: 0.0 ~ 10.0
 	ranged_stamina_consumption = 1.0
