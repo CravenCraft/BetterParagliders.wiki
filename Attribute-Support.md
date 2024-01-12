@@ -1,0 +1,2 @@
+# Custom Attributes
+This mod contains multiple attributes that determine how stamina is drained. These attributes are all by default 0, but if a modpack author were to implement any kind of mod that can affect attributes ([Pufferfish's Skills](https://www.curseforge.com/minecraft/mc-mods/puffish-skills) or [Project MMO](https://www.curseforge.com/minecraft/mc-mods/project-mmo)).
