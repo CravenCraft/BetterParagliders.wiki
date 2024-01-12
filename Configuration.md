@@ -40,7 +40,3 @@
   * **Description**: The strength applied to the depletion effect above (The default is 2 and 7. A value such as 4 would apply Weakness IV).  
   If no value is set here, and an extra effect is added above, then the effect strength will default to 1.
   * **Default Value**: [4, 18]
-
-	#The strength applied to the depletion effect above (The default is 2 and 7. A value such as 4 would apply Weakness IV).
-	#If no value is set here, and an extra effect is added above, then the effect strength will default to 1.
-	effects_strength = [5, 1]
