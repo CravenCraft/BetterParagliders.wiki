@@ -1,0 +1,1 @@
+A compat mod created to bring the [https://www.curseforge.com/minecraft/mc-mods/paragliders](Paragliders) stamina system to [https://www.curseforge.com/minecraft/mc-mods/better-combat-by-daedelus](Better Combat). 
