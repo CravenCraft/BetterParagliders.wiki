@@ -3,11 +3,11 @@
   * **Default Value**: 1.0
   * **Range**: 0.0 - 10.0
 * **two_handed_stamina_consumption**: How much more/less stamina is consumed from two handed attacks  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(stacks with melee_stamina_consumption).
+  * **Note**: stacks with **melee_stamina_consumption**
   * **Default Value**: 2.0
   * **Range**: 0.0 ~ 10.0
 * **one_handed_stamina_consumption**: How much more/less stamina is consumed from one handed attacks  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(stacks with melee_stamina_consumption).
+  * **Note**: stacks with **melee_stamina_consumption**
   * **Default Value**: 2.5
   * **Range**: 0.0 ~ 10.0
 	#The base amount of stamina a range attack will cost.
