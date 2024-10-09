@@ -4,8 +4,26 @@ Out of the box this mod should support _most_ modded weapons to a certain degree
 
 Well, that's entirely possible with the help of datapacks! 
 
+# Datapack Structure
+Works just like any other datapack structure. Simply create a folder with the namespace of the mod, then include a **subfolder** with the name **stamina_cost**. Inside this subfolder should be one single **json** file that will contain all of the items you want to override for the given mod, but multiple can be added if you want to break things up and better organize everything. 
+
+## Example of Datapack Structure
+```
+---> DatapackName
+       |
+       ---> data
+               |
+                ---> <mod_name_space>
+                            |
+                            ---> stamina_cost
+                                       |
+                                       ---> stamina_cost_item_overrides.json
+```
+
+
 # Required Fields
 * **type** - A **String** value that can be either **melee_weapon**, **ranged_weapon**, or **shield**.
+* **name** - A **String** value that will be the name of the item to be added. This is the name that can be found when tooltips are enabled.
 * **stamina_cost** - An **Integer** value that can be any positive value (ex., 0, 5, 10).
 
 # Examples
